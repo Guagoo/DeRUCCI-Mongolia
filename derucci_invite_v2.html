@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeRUCCI Mongolia — Нээлтийн урилга</title>
+<meta property="og:title" content="DeRUCCI Mongolia — Нээлтийн урилга">
+<meta property="og:description" content="2026.06.20 | 11:00 | Outdoor World, БЗД — Дэлхийн premium матрасыг Монголд анх удаа туршаарай!">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0a0a0a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    font-family: Arial, sans-serif;
+  }
+  .card {
+    background: #0e0e0e;
+    border-radius: 4px;
+    overflow: hidden;
+    max-width: 480px;
+    width: 100%;
+    font-family: 'Playfair Display', Georgia, serif;
+    box-shadow: 0 0 60px rgba(201,168,76,0.12);
+  }
+  .gold-bar {
+    height: 4px;
+    background: linear-gradient(90deg, #8a6a1e, #c9a84c, #e8cc7a, #c9a84c, #8a6a1e);
+  }
+  .inner {
+    padding: 2.5rem 2rem 2rem;
+    position: relative;
+  }
+  .corner-tl, .corner-tr, .corner-bl, .corner-br {
+    position: absolute; width: 36px; height: 36px;
+  }
+  .corner-tl { top: 16px; left: 16px; border-top: 1px solid #c9a84c; border-left: 1px solid #c9a84c; }
+  .corner-tr { top: 16px; right: 16px; border-top: 1px solid #c9a84c; border-right: 1px solid #c9a84c; }
+  .corner-bl { bottom: 16px; left: 16px; border-bottom: 1px solid #c9a84c; border-left: 1px solid #c9a84c; }
+  .corner-br { bottom: 16px; right: 16px; border-bottom: 1px solid #c9a84c; border-right: 1px solid #c9a84c; }
+  .eyebrow {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: #c9a84c;
+    text-transform: uppercase;
+    margin-bottom: 1.6rem;
+  }
+  .brand {
+    text-align: center;
+    margin-bottom: 0.3rem;
+    line-height: 1;
+  }
+  .brand .de { font-size: 36px; font-weight: 700; color: #fff; letter-spacing: 2px; }
+  .brand .ru { font-size: 36px; font-weight: 400; color: #c9a84c; letter-spacing: 2px; }
+  .brand-sub {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 5px;
+    color: #777;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+  }
+  .divider {
+    display: flex; align-items: center; gap: 10px; margin-bottom: 2rem;
+  }
+  .dline {
+    flex: 1; height: 1px;
+    background: linear-gradient(90deg, transparent, #c9a84c66, #c9a84c, #c9a84c66, transparent);
+  }
+  .ddot {
+    width: 7px; height: 7px; background: #c9a84c; transform: rotate(45deg); flex-shrink: 0;
+  }
+  .invite-label {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #999;
+    margin-bottom: 0.8rem;
+  }
+  .headline {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.5;
+    margin-bottom: 0.4rem;
+  }
+  .headline-mn {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #c9a84c;
+    letter-spacing: 0.5px;
+    margin-bottom: 2rem;
+  }
+  .info-row {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    background: #161616;
+    border: 1px solid #252525;
+    border-radius: 2px;
+    margin-bottom: 1rem;
+  }
+  .info-sep { background: #c9a84c33; }
+  .info-block {
+    padding: 1.2rem 0.8rem;
+    text-align: center;
+  }
+  .info-icon { font-size: 18px; color: #c9a84c; margin-bottom: 6px; }
+  .info-lbl {
+    font-family: Arial, sans-serif;
+    font-size: 8px; letter-spacing: 3px; color: #555;
+    text-transform: uppercase; margin-bottom: 4px;
+  }
+  .info-val {
+    font-size: 15px; font-weight: 700; color: #fff; line-height: 1.2;
+  }
+  .info-sub { font-family: Arial, sans-serif; font-size: 10px; color: #777; margin-top: 2px; }
+  .loc-box {
+    background: #131313;
+    border: 1px solid #222;
+    border-left: 2px solid #c9a84c;
+    border-radius: 2px;
+    padding: 1rem 1.1rem;
+    margin-bottom: 1.5rem;
+    display: flex; gap: 12px; align-items: flex-start;
+  }
+  .loc-icon { font-size: 18px; color: #c9a84c; flex-shrink: 0; margin-top: 2px; }
+  .loc-lbl {
+    font-size: 8px; letter-spacing: 3px; color: #555;
+    text-transform: uppercase; margin-bottom: 4px;
+  }
+  .loc-name { font-size: 13px; color: #fff; font-weight: 500; margin-bottom: 2px; }
+  .loc-addr { font-size: 11px; color: #777; line-height: 1.5; }
+  .chips {
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+    gap: 6px; margin-bottom: 1.8rem;
+  }
+  .chip {
+    text-align: center; padding: 0.8rem 0.3rem;
+    border: 1px solid #222; border-radius: 2px; background: #121212;
+  }
+  .chip-icon { font-size: 18px; color: #c9a84c; margin-bottom: 5px; }
+  .chip-txt { font-family: Arial, sans-serif; font-size: 9.5px; color: #aaa; line-height: 1.4; }
+  .cta-txt {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 11px; color: #777;
+    line-height: 1.7; margin-bottom: 1.2rem;
+  }
+  .btn {
+    display: block; width: 100%;
+    background: linear-gradient(135deg, #c9a84c, #e8cc7a);
+    color: #0e0e0e;
+    font-family: Arial, sans-serif;
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 3px; text-transform: uppercase;
+    padding: 13px; border-radius: 1px;
+    text-decoration: none; text-align: center;
+    margin-bottom: 1.8rem;
+  }
+  .footer-txt {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 9.5px; color: #444;
+    letter-spacing: 0.5px; line-height: 2;
+  }
+  .footer-txt span { color: #c9a84c; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="gold-bar"></div>
+  <div class="inner">
+    <div class="corner-tl"></div><div class="corner-tr"></div>
+    <div class="eyebrow">Official Grand Opening Invitation</div>
+    <div class="brand"><span class="de">De</span><span class="ru">RUCCI</span></div>
+    <div class="brand-sub">Healthy Sleep · Premium Mattress</div>
+    <div class="divider"><div class="dline"></div><div class="ddot"></div><div class="dline"></div></div>
+    <div class="invite-label">Эрхэм хүндэт таныг болон танай гэр бүлийг</div>
+    <div class="headline">Нээлтийн арга хэмжээнд<br>урьж байна</div>
+    <div class="headline-mn">DeRUCCI Mongolia — Албан ёсны дэлгүүрийн нээлт</div>
+    <div class="info-row">
+      <div class="info-block">
+        <div class="info-icon"><i class="ti ti-calendar-event"></i></div>
+        <div class="info-lbl">Огноо</div>
+        <div class="info-val">2026.06.20</div>
+        <div class="info-sub">Хагассайн өдөр</div>
+      </div>
+      <div class="info-sep"></div>
+      <div class="info-block">
+        <div class="info-icon"><i class="ti ti-clock"></i></div>
+        <div class="info-lbl">Цаг</div>
+        <div class="info-val">11:00</div>
+        <div class="info-sub">Арга хэмжээ эхлэнэ</div>
+      </div>
+    </div>
+    <div class="loc-box">
+      <div class="loc-icon"><i class="ti ti-map-pin"></i></div>
+      <div>
+        <div class="loc-lbl">Байршил</div>
+        <div class="loc-name">Outdoor World</div>
+        <div class="loc-addr">БЗД, 11-р хороо, Бага тэнгэрийн ам<br>Дүнжингаравын гудамж</div>
+      </div>
+    </div>
+    <div class="chips">
+      <div class="chip">
+        <div class="chip-icon"><i class="ti ti-bed"></i></div>
+        <div class="chip-txt">Матрас туршиж үзэх</div>
+      </div>
+      <div class="chip">
+        <div class="chip-icon"><i class="ti ti-gift"></i></div>
+        <div class="chip-txt">Гарын бэлэг</div>
+      </div>
+      <div class="chip">
+        <div class="chip-icon"><i class="ti ti-discount-2"></i></div>
+        <div class="chip-txt">Нээлтийн онцгой урамшуулал</div>
+      </div>
+    </div>
+    <div class="cta-txt">
+      Чанартай нойр — эрүүл амьдралын эхлэл.<br>
+      DeRUCCI брэндийн дэлхийд танигдсан чанарыг Монголд анх удаа туршиж мэдэрнэ үү.
+    </div>
+    <a class="btn" href="https://maps.app.goo.gl/TQUiTt9UgQ9uYMPj6">📍 Байршил харах</a>
+    <div class="divider"><div class="dline"></div><div class="ddot"></div><div class="dline"></div></div>
+    <div class="footer-txt">
+      Албан ёсны дистрибьютор: <span>Planet International LLC</span><br>
+      facebook.com/DeRUCCI.Mongolia
+    </div>
+    <div class="corner-bl"></div><div class="corner-br"></div>
+  </div>
+  <div class="gold-bar"></div>
+</div>
+</body>
+</html>
